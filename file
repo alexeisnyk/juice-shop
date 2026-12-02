@@ -1,0 +1,14 @@
+import { type Request, type Response } from 'express'
+import fs from 'fs'
+import path from 'path'
+
+export function snykDemo () {
+  return (req: Request, res: Response) => {
+    const fileName = req.query.file as string
+    const filePath = path.join(__dirname, '../data/', fileName)
+
+    // Snyk Code flags unsanitized user input passed to fs.readFileSync as Path Traversal
+    const content = fs.readFileSync(filePath, 'utf8')
+    res.send(content)
+  }
+}
