@@ -97,6 +97,7 @@
     ]
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.1190.0",
     "body-parser": "^1.19.0",
     "check-dependencies": "^1.1.0",
     "clarinet": "^0.12.4",
@@ -184,6 +185,8 @@
     "sinon-chai": "^3.5.0",
     "socket.io-client": "^2.3.0",
     "standard": "^14.3.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
     "webdriver-manager": "^12.1.7"
   },
   "engines": {
